@@ -7,7 +7,7 @@ For that we will use [Dckuino.js](https://github.com/Thecakeisgit/Dckuino.js), a
 ## Step 1 - Generate a version
 You need to go to the [Dckuino.js live version](https://thecakeisgit.github.io/Dckuino.js/), then enter this DuckyScript on the left Text Area :
 ```vbs
-STRING abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 !#$%&'`*~{}[]()%,;:!?-_./+=<>"\
+STRING !"#$%&'()*+,-./0123456789:;<=>?ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^`_abcdefghijklmnopqrstuvwxyz{|}~ @
 ```
 You need to click **Compile**, and then click **Download sketch !**, now select the **sample** locale and finally click **Start Download !**
 
@@ -17,7 +17,7 @@ Save the zip and extract it wherever you are.
 Keep in you head that your goal it to make you "Arduino"(Official or clone) write this : 
 
 ```
-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 !#$%&'`*~{}[]()%,;:!?-_./+=<>"\
+!"#$%&'()*+,-./0123456789:;<=>?ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^`_abcdefghijklmnopqrstuvwxyz{|}~ @
 ```
 when you upload your code and you plug it in you computer.
 
