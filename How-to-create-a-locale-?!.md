@@ -42,6 +42,6 @@ create a new file named **[a-z]_[A-Z].lang** (<u>Example :</u> en_US.lang) in **
 
 Then add you file name without the **.lang** extension in a new line in **lang/localeList** file (<u>Example :</u> en_US).
 
-Now send me a pull request with your new locale :D 
+Now you can send a pull request with your new locale :D 
 
 **Thanks for your contribution !**
